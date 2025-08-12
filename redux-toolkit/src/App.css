@@ -1,0 +1,114 @@
+/* General container styling */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  background: #f7f8fc;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-top: 50px;
+}
+
+/* Todo app card */
+.todo-app {
+  background: #ffffff;
+  padding: 25px 30px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Title styling */
+.todo-app h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form row styling */
+.row {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+/* Input field */
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+input[type="text"]:focus {
+  border-color: #4cafef;
+}
+
+/* Add Task button */
+button {
+  padding: 10px 18px;
+  border: none;
+  background-color: #4cafef;
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+button:hover {
+  background-color: #3a8fd6;
+}
+
+/* Task list */
+#list-container {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+/* Each task */
+#list-container li {
+  background: #f1f3f6;
+  margin-bottom: 8px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.2s;
+}
+#list-container li:hover {
+  background: #e8ecf3;
+}
+
+/* Task text */
+#list-container p {
+  margin: 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Delete icon */
+.icon-style {
+  font-size: 1.4rem;
+  color: #ff4d4d;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.icon-style:hover {
+  color: #d93636;
+}
+
+/* Fetch Tasks button style */
+button:nth-of-type(2) {
+  margin-top: 10px;
+  width: 100%;
+  background-color: #10b981;
+}
+button:nth-of-type(2):hover {
+  background-color: #0e9e74;
+}
